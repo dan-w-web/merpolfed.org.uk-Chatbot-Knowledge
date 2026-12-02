@@ -1,6 +1,6 @@
 # Merseyside Police Federation - Chatbot Knowledge Base
 
-_Last updated: 01 November 2026_
+_Last updated: 02 December 2026_
 
 _Source: https://merpolfed.org.uk_
 
@@ -16,7 +16,6 @@ This document is generated automatically from the live website and its policy do
 - [Resources](#resources)
 - [Offers and Discounts](#offers-and-discounts)
 - [Service Providers](#service-providers)
-- [Holiday Lets](#holiday-lets)
 - [Forms](#forms)
 - [Federation Policies](#federation-policies)
 - [Government Guidance](#government-guidance)
@@ -202,7 +201,7 @@ Source: https://merpolfed.org.uk/merseyside-police-federation/our-workplace-reps
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -218,7 +217,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -261,7 +259,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Merseyside Police Federation
 Our Workplace Reps
@@ -275,7 +272,7 @@ Source: https://merpolfed.org.uk/merseyside-police-federation/our-full-time-reps
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -291,7 +288,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -334,7 +330,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Merseyside Police Federation
 Our Full-Time Reps
@@ -425,155 +420,6 @@ Source: https://merpolfed.org.uk/group-insurance/group-insurance-policy-document
 - Mobile phone Policy – 1st May 2026
 - Personal Accident Policy – 1st May 2026
 - Vehicle Breakdown Policy – 1st May 2026
-
-### Malvern Lodge Holiday Lets
-
-Source: https://merpolfed.org.uk/group-insurance/malvern-lodge-holiday-lets/
-
-Skip to content
-90 Days Notice Calculator:
-Sat, 30 January 2027
-The Hub (For Reps)
-National Website
-Search
-Quick Ref Guide
-Home
-What We Do
-Contact Us
-Our Facilities
-Who’s Who
-Group Insurance
-Policy Documents
-Scheme Benefits Booklet
-Travel Policy
-Application & Claims Forms
-Kinsella Clarke
-Malvern Lodge Holiday Lets
-Money Guided
-Charitable Trust
-How We Raise Funds
-How We Help
-Who We’ve Helped
-Monthly Lottery Draw Application
-Charitable Trust Application Form
-Christmas Hampers
-Annual Charity Dinner
-Donations and Legacies
-Get Advice
-Criminal Injuries Compensation Authority
-Equality, Diversity & Inclusion
-FAQs
-Health & Safety
-Misconduct
-PFEW Maternity Guide
-Pensions & Injury Awards
-Sickness
-Offers & Discounts
-Motorfinity
-Motor Source Group
-Police Insure
-Police Mutual
-Vertu Motors
-W Web Design & Hosting
-Service Providers
-Carpenters Group
-Chesterton Grant
-DGM Solicitors
-Gorvins Solicitors
-Harvey Howell Solicitors
-Lund Bennett
-Police Treatment Centres
-Ralli Solicitors
-Reflect Financial
-Serve & Protect
-The Ben Fund
-The Police Children’s Charity
-Slater and Gordon
-National Police Healthcare Scheme
-Wilson Grange Mortgages
-Holiday Lets
-Home
-Group Insurance
-Malvern Lodge Holiday Lets
-Malvern Lodge Holiday Lets
-
-### Group Insurance
-
-Source: https://merpolfed.org.uk/group-insurance/
-
-#### Group Insurance
-
-###### Important: Temporary Issue with Home Emergency Claims Telephone Number
-
-We’ve been made aware of a problem with our Home Emergency Claims telephone number, which has unfortunately stopped working. The issue is currently under investigation, and we’re unsure when the original number will be restored.
-
-If you need to make a claim, please use our new telephone number:
-
-This number is already live and ready to take your calls.
-
-✅ Alternatively, you can continue to submit your claim via our online Claims Portal, which remains fully operational and unaffected.
-
-We apologise for any inconvenience, especially if you’re trying to make a claim over the weekend, and we appreciate your patience while we resolve this issue.
-
-Malvern House Group Insurance is a Group of Insurances that have been specially picked by your local Federation Branch, to assist and protect you and your family in times of need. This scheme is open to Police Officers, Police Staff and can be continued into retirement. These Insurances have all been grouped together under one package, which allows for the premiums to be kept low, and if these insurances were purchased individually, they will be much more expensive.
-
-You can have all the below with just one single premium deducted from salary or pension and no worry over having to renew your insurance each year, as this happens automatically.
-
-If you are a member of the group insurance scheme you can download all the details to your phone wallet, just scan the QR code.
-
-You’ll have all the useful numbers at your fingertips.
-
-
-
-##### Price
-
-**£35.25 PER MONTH FOR SERVING OFFICERS & STAFF. (SEE THE SCHEME BENEFIT BOOKLET FOR OTHER FEES)**
-
-Some of the above cover extends to your partner and family and further details for this and all the above listed cover can be found in the Scheme Benefits Booklet.
-
-##### The Benefits
-
-- Life Insurance: £140,000
-- Critical Illness: £5,000
-- Terminal Prognosis Advance on Life Benefit
-- Accidental Loss of use following accident for: Sight in one of both eyes; One or more limbs; Hearing in one of both ears; speech
-- Child Critical Illness
-- Child Death Grant
-- Hospital Benefit for emergency admission: £50.00 a night for up to 7 nights
-- Emergency Dental Treatment following accident.
-- Unrecoverable Court compensation
-- Sick pay benefit when cut to half pay
-- Support 24
-- GP 24
-- Family worldwide Travel Insurance
-- Legal Expenses Cover
-- Home Emergency Assistance
-- Motor Breakdown Cover (UK)
-- Financial Service with Kinsella Clarke
-
-###### Application & Claims Forms
-
-Malvern House Group Insurance Policies can be found hereTo keep you up to date with current issues within the Federation and the wider…
-
-Find out more →### Group Insurance Policy Documents
-
-Critical Illness and Sickness Policy – 1st May 2026 Home Emergency Policy – 1st May 2026 Legal Expenses Policy – 1st May…
-
-Find out more →### Kinsella Clarke
-
-Your Group Insurance Scheme also includes the below additional benefit that are provided by the Trust. Philip Williams & Co do not…
-
-Find out more →### Malvern Lodge Holiday Lets
-
-Find out more →### Money Guided
-
-August Prize Draw Starting 1st August, the Money Guided quiz is doing something new: one subject, all 28 days. Crypto.Every previous round…
-
-Find out more →### Policy Documents
-
-Vehicle Breakdown Policy 01/05/2024Critical Illness & Sickness Policy 01/05/24Home Emergency Policy 01/05/2024Legal Expenses Policy 01/05/2024Personal Accident Policy 01/05/2024Life Assurance Policy - Serving…
-
-Find out more →
 
 ### Money Guided
 
@@ -690,9 +536,67 @@ Please refer to the application form for levels of cover and costs.
 
 To apply, simply complete the form and return to the e mail address on the form.
 
+### Group Insurance
+
+Source: https://merpolfed.org.uk/group-insurance/
+
+#### Group Insurance
+
+Malvern House Group Insurance is a Group of Insurances that have been specially picked by your local Federation Branch, to assist and protect you and your family in times of need. This scheme is open to Police Officers, Police Staff and can be continued into retirement. These Insurances have all been grouped together under one package, which allows for the premiums to be kept low, and if these insurances were purchased individually, they will be much more expensive.
+
+You can have all the below with just one single premium deducted from salary or pension and no worry over having to renew your insurance each year, as this happens automatically.
+
+##### Price
+
+**£35.25 PER MONTH FOR SERVING OFFICERS & STAFF. (SEE THE SCHEME BENEFIT BOOKLET FOR OTHER FEES)**
+
+Some of the above cover extends to your partner and family and further details for this and all the above listed cover can be found in the Scheme Benefits Booklet.
+
+##### The Benefits
+
+- Life Insurance: £140,000
+- Critical Illness: £5,000
+- Terminal Prognosis Advance on Life Benefit
+- Accidental Loss of use following accident for: Sight in one of both eyes; One or more limbs; Hearing in one of both ears; speech
+- Child Critical Illness
+- Child Death Grant
+- Hospital Benefit for emergency admission: £50.00 a night for up to 7 nights
+- Emergency Dental Treatment following accident.
+- Unrecoverable Court compensation
+- Sick pay benefit when cut to half pay
+- Support 24
+- GP 24
+- Family worldwide Travel Insurance
+- Legal Expenses Cover
+- Home Emergency Assistance
+- Motor Breakdown Cover (UK)
+- Financial Service with Kinsella Clarke
+
+###### Application & Claims Forms
+
+Malvern House Group Insurance Policies can be found hereTo keep you up to date with current issues within the Federation and the wider…
+
+Find out more →### Group Insurance Policy Documents
+
+Critical Illness and Sickness Policy – 1st May 2026 Home Emergency Policy – 1st May 2026 Legal Expenses Policy – 1st May…
+
+Find out more →### Kinsella Clarke
+
+Your Group Insurance Scheme also includes the below additional benefit that are provided by the Trust. Philip Williams & Co do not…
+
+Find out more →### Money Guided
+
+August Prize Draw Starting 1st August, the Money Guided quiz is doing something new: one subject, all 28 days. Crypto.Every previous round…
+
+Find out more →### Policy Documents
+
+Vehicle Breakdown Policy 01/05/2024Critical Illness & Sickness Policy 01/05/24Home Emergency Policy 01/05/2024Legal Expenses Policy 01/05/2024Personal Accident Policy 01/05/2024Life Assurance Policy - Serving…
+
+Find out more →
+
 ### Scheme Benefits Booklet (PDF)
 
-Source: https://merpolfed.org.uk/wp-content/uploads/2026/07/Malvern-House-Scheme-benefits-2026-v20.pdf
+Source: https://merpolfed.org.uk/wp-content/uploads/2026/11/Malvern-House-Scheme-benefits-2026-v22.pdf
 
 MALVERN HOUSE
 GROUP INSURANCE TRUST
@@ -1359,7 +1263,6 @@ of insurance
 emergency only, and any further or permanent repairs are the
 responsibility of the policyholder.
 Claims Helpline 0333 999 3554
-Or visit https://homeemergency.co.uk/arclegal/ to register a claim
 Please note that if you live in rented accommodation, it is the Landlord’s
 responsibility to conduct emergency repairs. In the first instance you
 should contact your Landlord. If they are unable to obtain assistance,
@@ -1397,7 +1300,7 @@ Six call-outs any one period of insurance up to
 How to make a claim
 £15,000 in total.
 Call the 24 hour Control Centre on
-+44 (0)1206 714 360 Please refer to policy wording for full terms conditions
++44 (0)1206 714 305 Please refer to policy wording for full terms conditions
 and limits.
 If you cannot connect call
 +44 (0)1603 327 180
@@ -1548,7 +1451,7 @@ Registered Office: One Creechurch Place,
 London, EC3A 5AF.
 Calls may be monitored and recorded for quality
 assurance purposes.
-PWI3109 - 07/26 - V21
+PWI3109 - 07/26 - V22
 
 ### Travel Policy (PDF)
 
@@ -3087,14 +2990,16 @@ Please read this Schedule in conjunction with the Group Life Policy - Police. An
 Policy are highlighted within this document.
 
 The Insured
+
 The Trustees of Malvern House Group Insurance Trust
 
 The Intermediary
 
 Philip Williams and Co (a trading name of Howden UK Brokers Ltd)
-
 Effective Date of the Insurance
+
 1st May 2026
+
 This replaces the policy schedule dated: 6th February 2026
 
 Termination Date of the Insurance
@@ -10149,7 +10054,7 @@ Find out more →### Charitable Trust Application Form
 
 Find out more →### Christmas Hampers
 
-Ho! Ho! Ho! Spread Some Christmas Joy! It would be great to think we aren’t needed at such a happy time but…
+Ho! Ho! Ho! Spread Some Christmas Joy! 2026 Applications now being accepted for consideration.It would be great to think we aren’t needed…
 
 Find out more →### Donations and Legacies
 
@@ -10188,39 +10093,6 @@ We also receive one off donations from officers who we have supported and throug
 In past years, working with PIPS Programmes, the Trust has been lucky to have been awarded £9,600 from the Big Lottery Fund via the National Lottery which was used to deliver mental health and suicide risk awareness training to local reps, members, staff at local schools and community groups. Major issues which are extremely relevant today.
 
 Our Charitable Trust is dedicated to providing for the community of Merseyside.
-
-### Christmas Hampers
-
-Source: https://merpolfed.org.uk/charitable-trust/christmas-charity-awards/
-
-#### Christmas Hampers
-
-##### Ho! Ho! Ho! Spread Some Christmas Joy!
-
-
-It would be great to think we aren’t needed at such a happy time but this is often when hardship, fear and violence is at its worst. Every year, at the beginning of November as Christmas approaches, we open our ‘Christmas Fund’ and encourage our Subscribing members and staff to submit applications to us for an award of either a food hamper, or retail vouchers, or both.
-
-Over 120 food hampers and over £10,000 worth of retail gift cards are donated and handed over by our members to victims of crime and vulnerable victims in the community, most of which are elderly people. This cannot replace or repair situations where loss or harm has happened, but it is an act of kindness from ourselves and our members to people living in sometimes very difficult situations.
-
-In addition to this, the Trust has also been able to provide a vast amount of toys for children living in refuge centres who may have never received a gift and selection boxes for Christmas parties held for underprivileged children.
-
-Our Christmas fund has grown in popularity over the years and we now receive in excess of 200 applications.
-
-All applications must of course comply with Charitable Trust Criteria, therefore, please make sure you follow our basic criteria to ensure the application is suitable :
-
-- The beneficiary resides in Merseyside.
-- There is evidence of loss, harm or distress to the beneficiary.
-- A hamper or voucher is a suitable award.
-
-Due to ever increasing demand applications will only be accepted from subscribing members of the Charitable Trust Lottery
-
-If you are not subscribing to the Lottery but wish join and be in with a chance of winning £750 first prize and £500 second prize every month, it’s a £1 per entry with a maximum of 5 entries being £5 per month. Click here Monthly Lottery Draw Application – Merseyside Police Federation to complete the form and apply.
-
-**The Christmas Fund is closed until November 2026.**
-
-Uncollected awards will be re allocated.
-
-The monthly awards are on hold during December, you can still make an application but no decision will be made until January.
 
 ### Annual Charity Dinner
 
@@ -10264,7 +10136,7 @@ Source: https://merpolfed.org.uk/charitable-trust/donations-and-legacies/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -10280,7 +10152,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -10323,7 +10194,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Charitable Trust
 Donations and Legacies
@@ -10337,7 +10207,7 @@ Source: https://merpolfed.org.uk/charitable-trust/monthly-charity-awards/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -10353,7 +10223,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -10396,7 +10265,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Charitable Trust
 Charitable Trust Application Form
@@ -10408,9 +10276,46 @@ Loading…
 
 Source: https://merpolfed.org.uk/charitable-trust/monthly-charity-lottery/
 
-90 Days Notice Calculator: Sat, 30 January 2027
+90 Days Notice Calculator: Tue, 2 March 2027
 
 Join the Merseyside Police Federation monthly charity lottery. All proceeds support the Charitable Trust.
+
+### Christmas Hampers
+
+Source: https://merpolfed.org.uk/charitable-trust/christmas-charity-awards/
+
+#### Christmas Hampers
+
+##### Ho! Ho! Ho! Spread Some Christmas Joy!
+
+
+**2026 Applications now being accepted for consideration.**
+
+It would be great to think we aren’t needed at such a happy time but this is often when hardship, fear and violence is at its worst. Every year, at the beginning of November as Christmas approaches, we open our ‘Christmas Fund’ and encourage our Subscribing members and staff to submit applications to us for an award of either a food hamper, or retail vouchers, or both.
+
+Over 120 food hampers and over £10,000 worth of retail gift cards are donated and handed over by our members to victims of crime and vulnerable victims in the community, most of which are elderly people. This cannot replace or repair situations where loss or harm has happened, but it is an act of kindness from ourselves and our members to people living in sometimes very difficult situations.
+
+In addition to this, the Trust has also been able to provide a vast amount of toys for children living in refuge centres who may have never received a gift and selection boxes for Christmas parties held for underprivileged children.
+
+Our Christmas fund has grown in popularity over the years and we now receive in excess of 200 applications.
+
+All applications must of course comply with Charitable Trust Criteria, therefore, please make sure you follow our basic criteria to ensure the application is suitable :
+
+- The beneficiary resides in Merseyside.
+- There is evidence of loss, harm or distress to the beneficiary.
+- A hamper or voucher is a suitable award.
+
+Due to ever increasing demand applications will only be accepted from subscribing members of the Charitable Trust Lottery
+
+If you are not subscribing to the Lottery but wish join and be in with a chance of winning £750 first prize and £500 second prize every month, it’s a £1 per entry with a maximum of 5 entries being £5 per month. Click here Monthly Lottery Draw Application – Merseyside Police Federation to complete the form and apply.
+
+Uncollected awards will be re allocated if not collected and delivered to the recipients nominated prior to the xmas period.
+
+The monthly awards are on hold during December, you can still make an application but no decision will be made until January.
+
+###### Apply for a Christmas Fund award
+
+Trouble seeing the form? Open the application form in a new tab.
 
 ## Pensions and Injury Awards
 
@@ -13070,7 +12975,7 @@ Source: https://merpolfed.org.uk/offers-discounts/police-insure/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -13086,7 +12991,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -13129,7 +13033,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Offers & Discounts
 Police Insure
@@ -14448,7 +14351,7 @@ Source: https://merpolfed.org.uk/services/harvey-howell-solicitors/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -14464,7 +14367,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -14507,7 +14409,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Service Providers
 Harvey Howell Solicitors
@@ -14704,7 +14605,7 @@ Source: https://merpolfed.org.uk/services/wilson-grange-mortgages/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -14720,7 +14621,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -14763,7 +14663,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Service Providers
 Wilson Grange Mortgages
@@ -14988,32 +14887,6 @@ CCoonnssuullttaanntt.. XXrraayy aanndd
 SSeeccttiioonn 22 ffoorrmm ttoo bbee
 ccoommpplleetteedd bbyy
 
-## Holiday Lets
-
-### Holiday Lets
-
-Source: https://merpolfed.org.uk/holiday-lets/
-
-#### Holiday Lets
-
-**Merseyside Police Federation 2027 Cottage and Lodge Bookings will be live for booking from**
-
-10.00 am Tuesday 8th September 2026
-
-10.00 am Tuesday 8th September 2026
-
-**Please do not call the office to book.**
-
-**Our T&C’s can be found here****https://www.merpolfedhols.org/enquire-and-stay#TandC****please read the full terms and note the following.****Please note we have a strict no pet no smoking policy in all of the holiday lets.****The member must be the lead party guest and in attendance during the stay, unfortunately the cottages cannot be booked for other people outside the organisation.**
-
-**To Book either Cottage** – you must be a serving/retired member, staff or support member of Merseyside Police. Other constabulary serving/retired members, staff or support member can book from January 2027. Just email merpol.bookings@polfed.org, unfortunately we will not be taking bookings over the phone. Please read the full terms and conditions before you book.
-
-**To Book the Lodge** – you must be a member of Malvern House Group Insurance Trust. Enquires for the Lodge can be made directly on the website https://www.merpolfedhols.org/malvern-lodge-nr-skipton. Checks will be made once enquires are received to ensure membership, please read the full terms and conditions before you book.
-
-**We receive hundreds of enquires and will get back to you as soon as possible.**
-
-**Look out for an email, check your spam.**
-
 ## Forms
 
 ### Forms
@@ -15048,7 +14921,7 @@ Source: https://merpolfed.org.uk/forms/2027-charity-ball/
 
 Skip to content
 90 Days Notice Calculator:
-Sat, 30 January 2027
+Tue, 2 March 2027
 The Hub (For Reps)
 National Website
 Search
@@ -15064,7 +14937,6 @@ Scheme Benefits Booklet
 Travel Policy
 Application & Claims Forms
 Kinsella Clarke
-Malvern Lodge Holiday Lets
 Money Guided
 Charitable Trust
 How We Raise Funds
@@ -15107,7 +14979,6 @@ The Police Children’s Charity
 Slater and Gordon
 National Police Healthcare Scheme
 Wilson Grange Mortgages
-Holiday Lets
 Home
 Forms
 2027 Charity Ball
@@ -15192,7 +15063,7 @@ About our services
 
 ###### About our services - Criminal Injuries Compensation Authority
 
-Customer Charter setting out the rights and responsibilities of anyone applying for criminal injuries compensation.
+Our Service Commitment setting out the rights and responsibilities of anyone applying for criminal injuries compensation.
 
 Guidance
 
@@ -15344,7 +15215,7 @@ Find out about our commitment to publishing in Welsh. Our Personal information c
 
 Source: https://www.polfed.org/
 
-Police exodus fears as Federation warns: pay up or lose more experienced officers The Police Federation responds to today’s Autumn Budget, warning the Government must tackle the cost of living, deliver fair police pay and properly fund frontline policing to retain experienced officers and keep the public safe. 28 October 2026 PFEW confirms 2027 subscription rate 27 October 2026 ‘Victims deserve better’: Detectives quitting as crushing workloads push officers to breaking point Police Federation’s second My Last Set campaign film exposes the impact of unmanageable workloads on detectives, their wellbeing and victims of crime. 27 October 2026 Policing is making officers sick and they deserve better Officers are being pushed to breaking point as stress, burnout and poor mental health grip policing, new survey exposes. 26 October 2026 Leadership Commission panel urges action on policing reform Commission findings spark debate on leadership, wellbeing and the future of policing. 22 October 2026 PFEW declares public health emergency in British policing Officers are paying an unacceptable price for a policing model that is taking too much. PFEW is demanding urgent action on workloads, wellbeing and the loss of experience before the crisis deepens further, Acting Deputy National Chair Paul Williams told the Annual Conference. 22 October 2026 POLICE mag View the latest editions of the national magazine Member Value Report How the Police Federation helps you Pensions FAQs Common questions about the police pension scheme Quick Reference Guide for police officers A basic summary of your main terms and conditions
+117 lengths for Ben: A daughter's swim to keep her dad's memory alive Through the challenge, Savannah hopes to ensure Ben's kindness, dedication and legacy are never forgotten. 1 December 2026 Former police officer’s mission to support everyone affected by serious road collisions A former police officer is helping transform support for people affected by serious road collisions, while giving officers a safe and independent way to connect victims and families with the help they need. 26 November 2026 Ralli joins Express Solicitors: What members need to know Members with active Ralli claims can be reassured their cases will continue as normal following the acquisition by Express Solicitors. 26 November 2026 Service challenges due to Microsoft outage 13 November 2026 Federation legal support helps injured officer secure £100,000 settlement Over several years, the legal team gathered medical evidence, obtained expert opinions and worked tirelessly to secure the best possible outcome for the member. 10 November 2026 First Minister honours Welsh Police Federation Bravery Award nominees at Senedd reception The reception brought together nominees and winners from all four Welsh police forces to honour the life-saving actions, selflessness and dedication that exemplify the very best of policing in Wales. 5 November 2026 POLICE mag View the latest editions of the national magazine Member Value Report How the Police Federation helps you Pensions FAQs Common questions about the police pension scheme Quick Reference Guide for police officers A basic summary of your main terms and conditions
 
 ### Police Pension Scheme 1987 In England And Wales
 
